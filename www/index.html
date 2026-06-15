@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>HTTP/1.1 Server with LRU Cache</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>HTTP/1.1 Server with LRU Web Cache</h1>
+        <p>This page is being served by a custom HTTP server written in C using raw POSIX sockets.</p>
+        <p>Reload this page a few times — check the response headers for <code>X-Cache: HIT</code> or <code>X-Cache: MISS</code>.</p>
+        <p>Try the <a href="/stats">/stats</a> endpoint to see cache hit/miss counters.</p>
+        <p>Try a missing page like <a href="/nope.html">/nope.html</a> to see a 404.</p>
+    </div>
+</body>
+</html>
